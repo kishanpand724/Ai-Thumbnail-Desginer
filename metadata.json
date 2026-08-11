@@ -1,0 +1,11 @@
+{
+  "name": "AI Studio Thumbnail KP Pro",
+  "description": "Native Android AI YouTube Thumbnail Studio powered by Gemini 3 Pro with Material Design 3.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
